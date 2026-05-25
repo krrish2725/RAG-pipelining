@@ -1,0 +1,25 @@
+Natural Language Processing (NLP)
+
+Natural Language Processing, commonly abbreviated as NLP, is a branch of artificial intelligence that deals with the interaction between computers and human language. The goal of NLP is to enable machines to understand, interpret, generate, and respond to human language in a meaningful and useful way.
+
+Key tasks in NLP include:
+
+Text Classification: Assigning predefined categories to text documents. Applications include sentiment analysis (determining if a review is positive or negative), spam detection, and topic categorization. Algorithms used range from traditional methods like Naive Bayes and SVM to modern deep learning approaches using transformers.
+
+Named Entity Recognition (NER): Identifying and classifying named entities in text into predefined categories such as person names, organizations, locations, dates, and monetary values. NER is crucial for information extraction from unstructured text.
+
+Machine Translation: Automatically translating text from one language to another. Early approaches used rule-based systems and statistical methods. Modern neural machine translation (NMT) systems, such as Google Translate, use encoder-decoder architectures with attention mechanisms.
+
+Text Summarization: Automatically generating a concise summary of a longer document. There are two main approaches: extractive summarization (selecting key sentences from the original text) and abstractive summarization (generating new sentences that capture the essence of the text).
+
+Question Answering: Building systems that can automatically answer questions posed in natural language. This can be based on a knowledge base, a document corpus, or using large language models.
+
+The evolution of NLP has been transformative. Early systems relied on hand-crafted rules and linguistic knowledge. The statistical revolution in the 1990s brought data-driven approaches. The introduction of word embeddings like Word2Vec (2013) and GloVe (2014) revolutionized how machines represent word meanings by mapping words to dense vector spaces where semantically similar words are closer together.
+
+The Transformer architecture, introduced in the landmark paper "Attention Is All You Need" by Vaswani et al. in 2017, fundamentally changed NLP. Unlike recurrent neural networks (RNNs), transformers process all tokens in a sequence simultaneously using self-attention mechanisms, enabling much faster training and better capture of long-range dependencies.
+
+BERT (Bidirectional Encoder Representations from Transformers), developed by Google in 2018, uses the transformer encoder to create deep bidirectional language representations. BERT is pre-trained on large corpora using masked language modeling and next sentence prediction tasks, then fine-tuned for specific downstream tasks.
+
+GPT (Generative Pre-trained Transformer), developed by OpenAI, uses the transformer decoder for auto-regressive language modeling. GPT-3 (2020) with 175 billion parameters demonstrated remarkable few-shot learning capabilities. GPT-4 (2023) further advanced the field with multi-modal capabilities.
+
+Challenges in NLP include handling ambiguity, understanding context, processing low-resource languages, detecting bias in language models, and ensuring factual accuracy in generated text. Hallucination, where models generate plausible-sounding but incorrect information, remains a significant problem in modern NLP systems.

@@ -1,0 +1,28 @@
+Computer Vision and Deep Learning
+
+Computer vision is a field of artificial intelligence that enables computers to interpret and understand visual information from the world, such as images and videos. It seeks to automate tasks that the human visual system can perform, including object detection, image classification, facial recognition, and scene understanding.
+
+Deep learning has revolutionized computer vision. Convolutional Neural Networks (CNNs) are the backbone of most modern computer vision systems. A CNN consists of multiple layers:
+- Convolutional Layers: Apply filters to input images to detect features like edges, textures, and shapes.
+- Pooling Layers: Reduce the spatial dimensions of the data, helping to decrease computational cost and control overfitting. Max pooling and average pooling are common techniques.
+- Fully Connected Layers: Connect every neuron to every neuron in the previous layer, typically used at the end of the network for classification.
+
+Landmark CNN architectures include:
+- LeNet-5 (1998): One of the earliest CNNs, developed by Yann LeCun for handwritten digit recognition.
+- AlexNet (2012): Won the ImageNet competition with a significant margin, sparking the deep learning revolution in computer vision.
+- VGGNet (2014): Demonstrated that deeper networks with small (3x3) filters can achieve better performance.
+- GoogLeNet/Inception (2014): Introduced the inception module, allowing the network to learn features at multiple scales.
+- ResNet (2015): Introduced residual connections (skip connections) that allowed training of very deep networks (100+ layers) by addressing the vanishing gradient problem.
+
+Object Detection goes beyond classification to localize objects within an image. Key approaches include:
+- R-CNN, Fast R-CNN, and Faster R-CNN: Region-based methods that propose candidate regions and classify them.
+- YOLO (You Only Look Once): A real-time object detection system that processes the entire image in a single pass, achieving high speed.
+- SSD (Single Shot MultiBox Detector): Another single-shot detection method balancing speed and accuracy.
+
+Image Segmentation assigns a class label to every pixel in an image. Types include:
+- Semantic Segmentation: Labels every pixel with a class (e.g., road, sky, car) but does not differentiate between instances of the same class.
+- Instance Segmentation: Differentiates between individual objects of the same class. Mask R-CNN is a popular architecture for this task.
+
+Recent advances include Vision Transformers (ViT), which apply the transformer architecture directly to image patches, achieving competitive results with CNNs. Diffusion models have also emerged as powerful generative models for image synthesis, with models like DALL-E, Stable Diffusion, and Midjourney creating highly realistic images from text descriptions.
+
+Applications of computer vision span numerous industries: autonomous driving, medical imaging (detecting tumors, analyzing X-rays), surveillance and security, augmented reality, agricultural monitoring, manufacturing quality control, and retail analytics.

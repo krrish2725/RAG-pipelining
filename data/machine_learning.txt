@@ -1,0 +1,22 @@
+Machine Learning Fundamentals
+
+Machine learning is a subset of artificial intelligence that focuses on developing algorithms and statistical models that enable computer systems to improve their performance on a specific task through experience, without being explicitly programmed. It is one of the most impactful branches of AI in the modern era.
+
+There are three primary types of machine learning:
+
+1. Supervised Learning: In supervised learning, the algorithm is trained on a labeled dataset, meaning each training example is paired with an output label. The model learns a mapping from inputs to outputs and can then make predictions on new, unseen data. Common algorithms include Linear Regression, Logistic Regression, Decision Trees, Random Forests, Support Vector Machines (SVM), and Neural Networks. Applications include spam detection, image classification, and medical diagnosis.
+
+2. Unsupervised Learning: In unsupervised learning, the algorithm is given data without explicit labels and must find hidden patterns or intrinsic structures in the data. Common techniques include K-Means Clustering, Hierarchical Clustering, Principal Component Analysis (PCA), and Autoencoders. Applications include customer segmentation, anomaly detection, and data compression.
+
+3. Reinforcement Learning: In reinforcement learning, an agent learns to make decisions by performing actions in an environment and receiving rewards or penalties. The agent aims to maximize cumulative reward over time. Key concepts include the Markov Decision Process, Q-Learning, and Policy Gradient methods. Applications include game playing (e.g., AlphaGo), robotics, and autonomous vehicles.
+
+Key concepts in machine learning include:
+- Training and Test Sets: Data is split into training data (used to build the model) and test data (used to evaluate performance).
+- Overfitting and Underfitting: Overfitting occurs when a model learns the training data too well, including noise, and performs poorly on new data. Underfitting occurs when a model is too simple to capture the underlying pattern.
+- Cross-Validation: A technique used to assess how well a model generalizes by splitting data into multiple training and validation subsets.
+- Feature Engineering: The process of selecting, transforming, or creating features from raw data to improve model performance.
+- Hyperparameter Tuning: The process of optimizing the settings that control the learning process, such as learning rate, number of trees, or regularization strength.
+
+The bias-variance tradeoff is a fundamental concept. Bias refers to errors from oversimplified models (underfitting), while variance refers to errors from overly complex models (overfitting). The goal is to find a balance that minimizes total error.
+
+Popular machine learning frameworks include Scikit-learn for classical ML algorithms, TensorFlow and PyTorch for deep learning, and XGBoost for gradient boosting methods. These frameworks have democratized machine learning, making it accessible to developers and researchers worldwide.

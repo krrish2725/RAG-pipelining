@@ -1,0 +1,13 @@
+History of Artificial Intelligence
+
+The concept of artificial intelligence dates back to antiquity, with myths and stories of artificial beings endowed with intelligence. However, the formal field of AI research was founded at a conference at Dartmouth College in 1956, where the term "Artificial Intelligence" was coined by John McCarthy.
+
+In the early days, AI researchers were optimistic about the potential of machines to mimic human intelligence. The 1950s and 1960s saw the development of early AI programs such as the Logic Theorist, created by Allen Newell and Herbert A. Simon in 1956, which was designed to prove mathematical theorems. Another landmark was ELIZA, developed by Joseph Weizenbaum at MIT in 1966, which simulated a psychotherapist and demonstrated early natural language processing capabilities.
+
+The 1970s and 1980s brought what is known as the "AI Winter," a period of reduced funding and interest in AI research due to unmet expectations. Despite this, the era also saw the rise of expert systems — programs designed to emulate the decision-making abilities of human experts. MYCIN, developed at Stanford University, was one of the first expert systems and was used for diagnosing bacterial infections.
+
+The resurgence of AI began in the late 1990s and 2000s, largely driven by advances in machine learning and the availability of large datasets. IBM's Deep Blue defeated world chess champion Garry Kasparov in 1997, marking a significant milestone. The 2010s brought deep learning breakthroughs, with convolutional neural networks achieving human-level performance in image recognition tasks.
+
+In 2012, a deep neural network called AlexNet won the ImageNet competition by a significant margin, sparking a revolution in computer vision. Google's DeepMind developed AlphaGo, which defeated the world champion Go player Lee Sedol in 2016, demonstrating the power of reinforcement learning combined with deep neural networks.
+
+Today, AI is a rapidly evolving field that encompasses machine learning, natural language processing, computer vision, robotics, and many other subfields. The development of large language models like GPT, BERT, and LLaMA has transformed how we interact with technology, enabling applications from chatbots and virtual assistants to code generation and scientific discovery.
